@@ -12,6 +12,7 @@ function clamp(value, min, max) {
 }
 
 // move the "No" button anywhere in viewport
+//lol
 //get a life
 function moveNoAwayFrom(x, y) {
   if (!avoidEnabled) return;
